@@ -4,3 +4,7 @@
 * [2e6](https://aurora.network/articles/183-sobytija/61414-2-mln-molodykh-ne-uchatsja-i-ne-rabotajut-organizatoram-pensionnoy-reformy-jetogo-malo)
 * [8,7e9](https://aurora.network/articles/136-chelovek-i-obshhestvo/61306-pensionnaja-reforma-net-ne-slyshali-rossiyskie-milliardery-stali-bogache-na-8-7-mlrd)
 * [prf](https://realty.newsru.com/article/30aug2018/pensia)
+
+***
+* https://www.youtube.com/watch?time_continue=1&v=_tb-d5Eq8kY
+* https://www.youtube.com/watch?v=ijVBf8yEDaY
