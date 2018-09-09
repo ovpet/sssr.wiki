@@ -2,3 +2,5 @@
 * [def](https://aurora.network/articles/6-jekonomika/61244-defolt-po-sotsial-nym-objazatel-stvam-v-rossii)
 * [e](https://aurora.network/articles/10-vlast-i-obshhestvo/61276-pensii-tochki-nad-e)
 * [2e6](https://aurora.network/articles/183-sobytija/61414-2-mln-molodykh-ne-uchatsja-i-ne-rabotajut-organizatoram-pensionnoy-reformy-jetogo-malo)
+* [8,7e9](https://aurora.network/articles/136-chelovek-i-obshhestvo/61306-pensionnaja-reforma-net-ne-slyshali-rossiyskie-milliardery-stali-bogache-na-8-7-mlrd)
+* [prf](https://realty.newsru.com/article/30aug2018/pensia)
