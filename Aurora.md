@@ -1,6 +1,3 @@
-### Coronavirus (COVID-19)
-* [Coronavirus (COVID-19)](https://github.com/trekhleb/covid-19) [dashboard](https://trekhleb.github.io/covid-19/) [Habr](https://habr.com/ru/post/493832/)
-
 ### ПР
 * [def](https://aurora.network/articles/6-jekonomika/61244-defolt-po-sotsial-nym-objazatel-stvam-v-rossii)
 * [e](https://aurora.network/articles/10-vlast-i-obshhestvo/61276-pensii-tochki-nad-e)
@@ -11,3 +8,7 @@
 ***
 * https://www.youtube.com/watch?time_continue=1&v=_tb-d5Eq8kY
 * https://www.youtube.com/watch?v=ijVBf8yEDaY
+
+***
+### Coronavirus (COVID-19)
+* [Coronavirus (COVID-19)](https://github.com/trekhleb/covid-19) [dashboard](https://trekhleb.github.io/covid-19/) [Habr](https://habr.com/ru/post/493832/)
